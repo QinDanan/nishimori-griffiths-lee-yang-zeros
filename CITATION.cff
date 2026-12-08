@@ -1,0 +1,17 @@
+cff-version: "1.2.0"
+message: "Please cite the paper using the preferred citation below."
+title: "Disproof of the Nishimori–Griffiths Conjecture on Monotonicity of Principal Lee–Yang Zeros and a Universal Low-Temperature Min-Cut Spectral Law"
+authors:
+  - family-names: Cao
+    given-names: Sen
+repository-code: "https://github.com/QinDanan/nishimori-griffiths-lee-yang-zeros"
+preferred-citation:
+  type: unpublished
+  title: "Disproof of the Nishimori–Griffiths Conjecture on Monotonicity of Principal Lee–Yang Zeros and a Universal Low-Temperature Min-Cut Spectral Law"
+  authors:
+    - family-names: Cao
+      given-names: Sen
+  year: 2026
+  version: v4
+  url: "https://zenodo.org/records/24964678"
+  doi: "10.5281/zenodo.24964678"
